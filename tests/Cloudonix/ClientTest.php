@@ -1,7 +1,7 @@
 <?php
     /**
      * @package cloudonix-php
-     * @file    tests/CXClientTest.php
+     * @file    tests/ClientTest.php
      * @author  Nir Simionovich <nirs@cloudonix.io>
      * @license MIT License (https://choosealicense.com/licenses/mit/)
      * @created 2023-05-14
@@ -15,7 +15,7 @@
     use Cloudonix\CloudonixClient ;
     use Cloudonix\TestConfiguration as TestConfiguration;
 
-    class CXClientTest extends TestCase
+    class _ClientTest extends TestCase
     {
         private CloudonixClient $cxClientTester;
         private Clara $consoleLogger;
@@ -23,7 +23,7 @@
 
         public function __construct(string $name)
         {
-            $this->consoleLogger = new Clara("CXClientTest");
+            $this->consoleLogger = new Clara("UnitClientTest");
             $testConfiguration = new TestConfiguration();
             $this->cxClientTester = new CloudonixClient(
                 $testConfiguration->apiKey,
